@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="icon" href="3121768.png" type="image/png">
+    <title>Cadastro e Contato</title>
+</head>
+<body>
+        <h1>Receba Nossas Últimas Notícias!</h1>
+            <a href="index.html">Voltar para Análise da Economia Brasileira</a>
+
+
+    <hr>
+
+    <main>
+        <h2>Inscrição do Nosso Newsletter</h2>
+
+       <form>
+    <p>
+        <label for="nome">Nome Completo:</label><br>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+    </p>
+
+    <p>
+        <label for="email">E-mail:</label><br>
+        <input type="email" id="email" name="email" placeholder="exemplo@dominio.com" required>
+    </p>
+
+    <p>
+        <label for="satisfacao-site">O quanto você gostou do nosso site?</label><br>
+        0 (Não gostei)
+        <input type="range" id="satisfacao-site" name="satisfacao_site" min="0" max="10" value="5" step="1">
+      10 (Gostei muito)</p>
+    <p>
+        <label for="idade">Idade:</label><br>
+        <input type="number" id="idade" name="idade" min="16" max="100">
+    </p>
+
+    <p>
+        <label for="interesse">Setor de Interesse:</label><br>
+        <select id="interesse" name="interesse">
+            <option value="mercado">Mercado Financeiro</option>
+            <option value="fiscal">Política Fiscal</option>
+            <option value="emprego">Emprego e Renda</option>
+        </select>
+    </p>
+
+    <p>
+        <label>Receber alertas urgentes?</label><br>
+        <input type="radio" id="sim" name="alertas" value="sim" checked>
+        <label for="sim">Sim</label><br>
+        <input type="radio" id="nao" name="alertas" value="nao">
+        <label for="nao">Não</label>
+    </p>
+
+    <p>
+        <button type="submit">Finalizar Cadastro</button>
+    </p>
+</form>
+   
+
+    <hr>
+      <p><i>© 2026 Rodrigo Gestão Financeira</i></p>
+   
+
+</body>
+</html>
